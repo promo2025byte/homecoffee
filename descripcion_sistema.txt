@@ -1,0 +1,120 @@
+================================================================================
+                        DOCUMENTACIÓN DEL SISTEMA
+                          HOME COFFEE - CAFETERÍA
+================================================================================
+
+DESCRIPCIÓN DEL SISTEMA
+=======================
+
+Home Coffee es un sitio web institucional para una cafetería local ubicada en 
+Ypacarai, Paraguay. El sistema permite a los visitantes conocer información 
+sobre la cafetería, visualizar su menú de productos y servicios, realizar 
+reservaciones de mesas y contactar con el establecimiento.
+
+El sitio nace de la necesidad de combinar aspectos recreativos, familiares y 
+laborales, ofreciendo un ambiente acogedor donde las personas pueden:
+- Disfrutar de juegos de mesa
+- Compartir en familia
+- Trabajar fuera de casa en un ambiente agradable
+- Disfrutar de una excelente gastronomía
+
+El sistema está compuesto por dos páginas principales:
+1. Página de Inicio (index.html): Muestra información general, menú y contacto
+2. Página de Reservaciones (reservation.html): Permite a los clientes reservar mesas
+
+
+TECNOLOGÍAS UTILIZADAS
+======================
+
+Frontend:
+---------
+- HTML5: Estructura semántica del sitio web
+- CSS3: Estilos y diseño responsive
+- JavaScript (jQuery): Interactividad y animaciones
+
+Frameworks y Librerías:
+-----------------------
+- Bootstrap 5 (bootstrap.min.css, bootstrap.min.js):
+  * Framework CSS responsive para diseño adaptable
+  * Sistema de grillas para layouts fluidos
+  * Componentes predefinidos (navbar, forms, buttons)
+  
+- Bootstrap Icons (bootstrap-icons.css):
+  * Iconos para la interfaz de usuario
+  
+- jQuery (jquery.min.js):
+  * Librería JavaScript para manipulación del DOM
+  * Facilita eventos y animaciones
+  
+- Vegas Background Slideshow (vegas.min.css, vegas.min.js):
+  * Plugin para crear slideshows de fondo con imágenes
+  * Animación Ken Burns implementada
+  
+- jQuery Sticky (jquery.sticky.js):
+  * Plugin para hacer elementos sticky al hacer scroll
+  
+- Google Fonts (Plus Jakarta Sans):
+  * Fuente tipográfica personalizada
+
+Recursos Multimedia:
+--------------------
+- Imágenes: Logo de la cafetería, fotografías del establecimiento
+- Videos: Video de fondo en formato MP4 (pexels-mike-jones-9046237.mp4)
+- Mapas: Integración con Google Maps Embed API
+
+
+ESTRUCTURA DEL PROYECTO
+=======================
+
+Home Coffee/
+│
+├── index.html                          # Página principal
+├── reservation.html                     # Página de reservaciones
+├── ABOUT THIS TEMPLATE.txt             # Información del template base
+│
+├── css/                                # Estilos CSS
+│   ├── bootstrap.min.css               # Bootstrap framework
+│   ├── bootstrap-icons.css             # Iconos de Bootstrap
+│   ├── vegas.min.css                   # Slideshow de fondo
+│   └── tooplate-barista.css            # Estilos personalizados
+│
+├── js/                                 # Scripts JavaScript
+│   ├── jquery.min.js                   # Librería jQuery
+│   ├── bootstrap.min.js                # JavaScript de Bootstrap
+│   ├── jquery.sticky.js                # Plugin sticky
+│   ├── click-scroll.js                 # Navegación por secciones
+│   ├── vegas.min.js                    # Slideshow plugin
+│   └── custom.js                       # Scripts personalizados
+│
+├── fonts/                              # Fuentes tipográficas
+│   ├── bootstrap-icons.woff
+│   └── bootstrap-icons.woff2
+│
+├── images/                             # Recursos de imágenes
+│   ├── logo.png                        # Logo principal
+│   ├── logo2.png                       # Logo alternativo
+│   ├── logo3.png                       # Logo utilizado en navbar
+│   ├── barman-with-fruits.jpg          # Imagen de reservaciones
+│   ├── happy-loving-couple-bakers-drinking-coffee-looking-notebook.jpg
+│   ├── happy-waitress-giving-coffee-customers-while-serving-them-coffee-shop.jpg
+│   ├── mid-section-waitress-wiping-espresso-machine-with-napkin-cafa-c.jpg
+│   ├── young-female-barista-wear-face-mask-serving-take-away-hot-coffee-paper-cup-consumer-cafe.jpg
+│   │
+│   ├── reviews/                        # Imágenes de reseñas
+│   │   ├── senior-man-white-sweater-eyeglasses.jpg
+│   │   └── young-beautiful-woman-pink-warm-sweater-natural-look-smiling-portrait-isolated-long-hair.jpg
+│   │
+│   ├── slides/                         # Imágenes para slideshow
+│   │   └── sincere-laugh-showing-picture-smartphone-casual-meeting-with-best-friends-restaurant-terrace.jpg
+│   │
+│   └── team/                           # Imágenes del equipo
+│       ├── cute-korean-barista-girl-pouring-coffee-prepare-filter-batch-brew-pour-working-cafe.jpg
+│       ├── portrait-elegant-old-man-wearing-suit.jpg
+│       ├── small-business-owner-drinking-coffee.jpg
+│       └── smiley-business-woman-working-cashier.jpg
+│
+└── videos/                             # Videos
+    └── pexels-mike-jones-9046237.mp4   # Video de fondo
+
+
+
